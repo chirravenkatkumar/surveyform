@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Interactive Survey Form</h2>
+
+    <form id="surveyForm">
+
+        <label>Name:</label>
+        <input type="text" id="name" required>
+
+        <label>Age:</label>
+        <input type="number" id="age" min="1" required>
+
+        <label>Country:</label>
+        <select id="country" required>
+            <option value="India">India</option>
+            <option value="USA">USA</option>
+            <option value="UK">UK</option>
+            <option value="Australia">Australia</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label>Religion:</label>
+        <select id="religion" required>
+            <option>Hindu</option>
+            <option>Christian</option>
+            <option>Muslim</option>
+            <option>Sikh</option>
+            <option>Other</option>
+        </select>
+
+        <label>Marital Status:</label>
+        <select id="marital" required>
+            <option>Single</option>
+            <option>Married</option>
+            <option>Divorced</option>
+            <option>Widow</option>
+        </select>
+
+        <label>Rate our Website (1-5):</label>
+        <input type="range" id="rate" min="1" max="5">
+
+        <label>Comments:</label>
+        <textarea id="comments" rows="3" placeholder="Write your feedback..."></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="saved"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
